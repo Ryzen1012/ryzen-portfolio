@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ryzen Guerrero — Web Developer</title>
+  <meta name="description" content="Portfolio of Ryzen Guerrero, a creative BSIT student and Web Developer specializing in HTML, CSS, JavaScript, and UI/UX design." />
+  <meta name="keywords" content="Ryzen Guerrero, web developer, BSIT, Holy Angel University, portfolio" />
+  <meta name="author" content="Ryzen Guerrero" />
+  <meta property="og:title" content="Ryzen Guerrero — Web Developer" />
+  <meta property="og:description" content="Creative BSIT student building visually appealing and functional web experiences." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="cursor" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- NAVIGATION -->
+  <nav role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="Ryzen Guerrero Home">
+  <img src="ryzenlogo.png" alt="Ryzen Guerrero Logo" style="width:40px;height:40px;object-fit:contain;">
+  <span class="nav-logo-text">RYZEN <span>GUERRERO</span></span>
+</a>
+    <ul class="nav-links" id="navLinks" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HOME SECTION -->
+  <main id="home-page" aria-labelledby="hero-name">
+    <div class="hero-bg-shape" aria-hidden="true"></div>
+    <div class="hero-bg-lines" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <!-- Left: Text -->
+      <div>
+        <p class="hero-tag">Web Developer · BSIT Student</p>
+        <h1 class="hero-name" id="hero-name">
+          <span class="first">Ryzen</span>
+          <span class="last">Guerrero</span>
+        </h1>
+        <p class="hero-title">// Crafting the Web with Purpose</p>
+        <p class="hero-sub">
+          Creative <strong>BSIT student</strong> at Holy Angel University specializing in web development and design. Passionate about building <strong>visually appealing, functional websites</strong> with an eye for detail and a love for clean UI.
+        </p>
+        <div class="hero-cta">
+          <a href="projects.html" class="btn btn-primary">View My Work</a>
+          <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+      <!-- Right: Logo Panel -->
+      <div class="hero-logo-panel" aria-hidden="true">
+        <div class="rg-logo-wrap">
+  <img src="ryzenlogo.png" alt="Ryzen Guerrero Logo" style="width:140px;height:140px;object-fit:contain;">
+</div>
+        <div class="status-badge">
+          <div class="pulse-dot"></div>
+          Available for internship
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Projects Strip -->
+    <div class="container">
+      <div class="featured-strip reveal">
+        <div class="featured-label">// Featured Projects</div>
+        <div class="featured-cards">
+          <a href="projects.html" class="feat-card">
+            <div class="feat-num">01</div>
+            <div class="feat-title">Fitness Hub & Supplements Store</div>
+            <div class="feat-desc">Responsive portfolio showcasing web projects and design work.</div>
+            <span class="feat-tag">HTML · CSS · JS</span>
+          </a>
+          <a href="projects.html" class="feat-card">
+  <div class="feat-num">02</div>
+  <div class="feat-title">Coffee & Bread UI Design</div>
+  <div class="feat-desc">Individual Figma UI design for a coffee and bread shop with warm layouts and components.</div>
+  <span class="feat-tag">Figma · UI Design</span>
+</a>
+          <a href="projects.html" class="feat-card">
+  <div class="feat-num">03</div>
+  <div class="feat-title">Coffee Shop Blog</div>
+  <div class="feat-desc">A WordPress coffee blog with guides, branding, and a clean inviting layout.</div>
+  <span class="feat-tag">WordPress · Blog · Design</span>
+</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="scroll-bar"></div>
+      <span>Scroll</span>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="footer-left">
+      <svg width="24" height="24" viewBox="0 0 60 60" aria-hidden="true">
+        <defs><linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a6eb5"/><stop offset="100%" stop-color="#3ab0f0"/></linearGradient></defs>
+        <rect x="4" y="8" width="10" height="36" fill="#f0e8e8" opacity="0.7"/>
+        <rect x="4" y="8" width="24" height="8"  fill="#f0e8e8" opacity="0.7"/>
+        <rect x="4" y="22" width="22" height="8" fill="#f0e8e8" opacity="0.7"/>
+        <polygon points="26,30 36,44 28,44 18,30" fill="#f0e8e8" opacity="0.7"/>
+        <path d="M38,18 Q56,18 56,30 Q56,44 42,44 L38,44 L38,34 L46,34 L46,30 Q46,26 42,26 Q38,26 38,30 L38,44 L32,44 L32,18 Z" fill="url(#fg)" opacity="0.8"/>
+        <polygon points="30,2 33,10 36,5 39,10 44,3 43,12 17,12 16,3 21,10 24,5 27,10" fill="#e8b840" opacity="0.9"/>
+      </svg>
+      <span class="footer-copy">© 2025 Ryzen Guerrero · Web Developer · Mabalacat City, Pampanga</span>
+    </div>
+    <span class="footer-right">Built with HTML, CSS &amp; JavaScript</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
